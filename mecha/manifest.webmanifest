@@ -1,0 +1,13 @@
+{
+  "name": "Starfall Expedition",
+  "short_name": "Starfall",
+  "lang": "en",
+  "id": "./",
+  "start_url": "./?resume=paused",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#101d24",
+  "background_color": "#101d24",
+  "icons": [{"src": "assets/starfall-icon.svg", "sizes": "any", "type": "image/svg+xml"}]
+}

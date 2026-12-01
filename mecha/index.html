@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101d24"><title>Starfall Expedition</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%235be6ca' d='M32 2 59 17v30L32 62 5 47V17z'/%3E%3Cpath fill='%23101d24' d='m32 12 5 15 15 5-15 5-5 15-5-15-15-5 15-5z'/%3E%3C/svg%3E"><link rel="preload" href="assets/audio/sfx-combat-v7.mp3" as="fetch" crossorigin fetchpriority="low"><link rel="preload" href="assets/cinematics/ark-flight-deck.webp" as="image"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css?v=bilingual-1"></head><body>
+<canvas id="world" aria-label="3D Battlefield" data-label="三维机甲战场" tabindex="0"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+<div id="arrival" hidden aria-hidden="true"><div class="arrival-film"><p></p><strong></strong></div></div>
+<div id="ui"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="touch"><div id="joystick" aria-label="Movement Joystick" data-label="触控移动"><span></span></div><div class="touch-actions"><button data-action="jump" data-copy="跃起" aria-label="Jump" data-label="跃起">Jump</button><button data-action="ground" aria-pressed="false" data-copy="贴地">Ground</button></div></div>
+<div id="cutin" aria-live="polite"></div><section id="loading" class="dock-loading" aria-label="Ark Bridge" data-label="方舟舰桥">
+  <div class="dock-aperture" aria-hidden="true"></div>
+  <div class="dock-console"><small data-copy="STARFALL · 方舟舰桥">STARFALL · ARK BRIDGE</small><p id="load-title" role="status">Connecting to Expedition Systems</p>
+    <span id="load-context"></span><progress id="load-meter" aria-label="Asset Loading Progress" data-label="模型载入进度"></progress><span id="load-progress"></span>
+  </div>
+</section>
+<script type="module" src="app.mjs?v=bilingual-1"></script>
+<noscript>Enable JavaScript to access the hangar.</noscript>
+</body></html>

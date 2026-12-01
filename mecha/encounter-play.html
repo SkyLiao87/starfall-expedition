@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101d24"><title>Starfall Expedition</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%235be6ca' d='M32 2 59 17v30L32 62 5 47V17z'/%3E%3Cpath fill='%23101d24' d='m32 12 5 15 15 5-15 5-5 15-5-15-15-5 15-5z'/%3E%3C/svg%3E"><link rel="stylesheet" href="style.css?v=boss-arsenal-2"><style>.map-legend{display:none}</style></head><body>
+<canvas id="world" aria-label="3D Battlefield" data-label="三维机甲战场" tabindex="0"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+<div id="arrival" hidden><p></p><strong></strong></div>
+<div id="ui"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="touch"><div id="joystick" aria-label="Movement Joystick" data-label="触控移动"><span></span></div><div class="touch-actions"><button data-action="jump" aria-label="Jump" data-label="跃起" data-copy="跃起">Jump</button><button data-action="ground" data-copy="贴地" aria-pressed="false">Ground</button></div></div>
+<div id="cutin" aria-live="polite"></div><div id="loading" class="dock-loading">
+  <div class="dock-art" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="dock-console"><small data-copy="方舟 / 远征舰桥">ARK EXPEDITION BRIDGE</small><p id="load-title" role="status">Connecting to Expedition Systems</p>
+    <progress id="load-meter" aria-label="Frame Loading Progress" data-label="机体载入进度"></progress><span id="load-progress"></span>
+  </div>
+</div>
+<script type="module" src="encounter-play.mjs?v=bilingual-1"></script>
+<noscript>Enable JavaScript to access the hangar.</noscript>
+</body></html>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#10191f"><link rel="icon" href="assets/starfall-icon.svg"><title>BASTION · 方舟机甲典藏</title><link rel="stylesheet" href="bastion.css?v=expedition-flow-1"></head>
+<body>
+<header><a class="wordmark" href="./?resume=paused">✦ <span>方舟机库<small>MECHANICAL COLLECTION / 01</small></span></a><a id="return" href="./?resume=paused">返回远征 ↗</a></header>
+<nav class="collection-switch" aria-label="选择典藏机甲"><select id="collection-select" aria-label="切换机甲"></select><a data-exhibit="bastion" href="?frame=bastion">01 BASTION</a><a data-exhibit="arc" href="?frame=arc">02 ARC</a><a data-exhibit="kestrel" href="?frame=kestrel">03 KESTREL</a></nav>
+<main>
+ <aside class="identity"><p class="eyebrow">HEAVY ARTILLERY</p><h1>BASTION</h1><h2>重装堡垒</h2><p class="intro">以厚重装甲承受冲击，<br>用双肩弹舱展开火力。</p>
+  <button id="reference-open" class="reference-card" aria-haspopup="dialog"><span class="reference-crop"><img src="assets/bastion/design.png" alt="BASTION 原始机甲立绘"></span><span class="reference-label">原始立绘 <b>↗</b></span></button>
+  <section class="structure"><small>结构观察</small><h3 id="part-title">完整机体</h3><p id="part-copy">层叠装甲覆盖承力框架。旋转查看背部动力组件，放大观察关节、检修盖与机械连接。</p></section>
+ </aside>
+ <section id="stage" aria-label="BASTION 三维展示区域"><canvas id="model" tabindex="0" aria-label="BASTION 三维机甲：拖动旋转，滚轮或双指缩放，方向键旋转"></canvas><div id="load" role="status"><span class="load-mark">✦</span><p id="load-copy">正在接入机甲陈列</p><progress id="progress" aria-label="机甲载入进度"></progress><button id="retry" hidden>重新连接</button></div>
+  <nav class="view-controls" aria-label="观察角度"><span class="front-views"><button data-view="front">正面</button><button data-view="illustration" hidden>立绘斜前</button></span><span class="oblique-views" hidden><button data-view="quarter">斜前</button><button data-view="quarter-right" hidden>右斜前</button></span><button data-view="side">侧面</button><button data-view="back">背面</button><button id="reset">全身复位</button></nav>
+  <div class="camera-note" id="camera-note">拖动旋转 · 滚轮 / 双指缩放 · 右键 / 双指平移</div>
+ </section>
+ <nav class="detail-controls" aria-label="查看机甲部位"><span>靠近观察</span><button data-part="head">头部</button><button data-part="chest">胸腔</button><button data-part="launcher">弹舱</button><button data-part="forearm" hidden>前臂</button><button data-part="knee">膝关节</button><button data-part="backpack">背包</button></nav>
+ <section class="motion-controls" aria-label="机甲姿态"><span>机体姿态</span><button data-motion="Standby" aria-pressed="true">整备站姿</button><button data-motion="Artillery" aria-pressed="false">炮击架势</button><button data-motion="Salvo" aria-pressed="false">后坐联动</button><button data-motion="Service" aria-pressed="false">关节展开</button><button id="rotate" aria-pressed="false">自动旋转</button></section>
+</main>
+<dialog id="reference"><div class="dialog-head"><div><small>BASTION / DESIGN ARCHIVE</small><h2>机体设计档案</h2></div><button id="reference-close" aria-label="关闭设计档案">关闭 ✕</button></div><nav aria-label="设计图种类"><button data-reference="original" aria-pressed="true">原始立绘</button><button data-reference="turnaround" aria-pressed="false">结构四视图</button><button data-reference="pieces" aria-pressed="false" hidden>部件四视图</button></nav><div id="part-tools" hidden><label for="design-part">选择部件</label><select id="design-part"></select><button id="isolate-part" type="button" disabled>查看单件 3D</button></div><div class="reference-image"><div class="reference-crop original"><img id="reference-image" src="assets/bastion/design.png" alt="BASTION 原始立绘"></div></div></dialog>
+<script type="module" src="bastion.mjs?v=bilingual-1"></script></body></html>
